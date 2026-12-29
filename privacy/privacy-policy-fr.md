@@ -1,0 +1,80 @@
+# Pawflake : politique de confidentialité
+
+Dernière mise à jour : 29 décembre 2026
+
+Cette politique concerne le jeu Pawflake sur Android.
+
+**En bref**
+
+- Il n'y a pas de compte. Le jeu ne demande jamais votre nom, votre adresse e-mail, vos contacts ni votre position précise.
+- Votre progression est enregistrée sur votre appareil. Nous n'en recevons pas de copie.
+- Nous recevons des statistiques sur la façon dont le jeu est joué, par exemple les niveaux réussis ou quittés, sans nom ni identifiant publicitaire.
+- Le jeu affiche des publicités de Google AdMob, qui collecte ses propres données. Là où la loi l'exige, votre accord est demandé avant.
+
+## 1. Qui est responsable
+
+Studio Hiccups  
+Contact pour toute question sur vos données : [studio.hiccups@gmail.com](mailto:studio.hiccups@gmail.com)
+
+## 2. Ce qui reste sur votre appareil
+
+Votre progression, vos objets, vos tenues et vos réglages, ainsi que la date de votre premier lancement et le nombre d'essais par niveau, sont enregistrés par le jeu sur votre appareil. Ils disparaissent si vous désinstallez l'application ou effacez ses données dans les réglages de l'appareil.
+
+## 3. Statistiques de jeu (Aptabase)
+
+Nous utilisons Aptabase pour voir où les joueurs restent bloqués, quelles fonctions sont utilisées et si les joueurs reviennent.
+
+**Ce qui est envoyé, pendant que vous utilisez le jeu :**
+
+- votre façon de jouer : par exemple les niveaux joués, réussis ou quittés, le temps passé, le nombre d'essais, les objets utilisés, votre progression générale, le nombre de jours depuis votre premier lancement et les réglages du jeu ;
+- le modèle de votre appareil, son système et la version de celui-ci, la langue et la région réglées sur l'appareil, et la version du jeu ;
+- l'heure de chaque événement et un numéro de session aléatoire, qui n'est pas conservé d'un lancement à l'autre.
+
+**Votre adresse IP :** comme pour toute connexion à internet, l'adresse IP de votre appareil parvient au serveur d'Aptabase. Selon Aptabase, elle est utilisée en mémoire pour déterminer votre pays et votre région et pour créer un identifiant qui change chaque jour, et elle n'est jamais enregistrée. Ces statistiques ne nous permettent pas de savoir qui vous êtes.
+
+**Qui les traite :** Aptabase (Technov Solutions SRL, Bucarest, Roumanie), pour notre compte, sur des serveurs situés dans l'Union européenne. Voir la [politique de confidentialité d'Aptabase](https://aptabase.com/legal/privacy) (en anglais).  
+**Durée de conservation :** jusqu'à 5 ans.  
+**Base légale (RGPD) :** notre intérêt légitime à corriger et améliorer le jeu.
+
+## 4. Publicités (Google AdMob)
+
+Le jeu affiche des publicités de Google AdMob. Certaines sont des vidéos que vous pouvez choisir de regarder contre une récompense.
+
+Selon Google, son logiciel publicitaire collecte et partage automatiquement :
+
+- votre adresse IP, qui peut servir à estimer votre position générale ;
+- vos interactions, comme les lancements de l'application, les appuis et les vidéos vues ;
+- des informations de diagnostic, comme les rapports de plantage ;
+- des identifiants, comme l'identifiant publicitaire de votre appareil.
+
+Google utilise ces données pour la publicité, la mesure et la prévention de la fraude. Google et ses partenaires publicitaires sont responsables de l'usage qu'ils en font, et peuvent les traiter hors de votre pays. Voir [comment Google utilise les données des applications qui ont recours à ses services](https://policies.google.com/technologies/partner-sites?hl=fr) et les [règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr).
+
+**Votre choix :** dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de Google vous demande votre choix avant le chargement des publicités. Il indique les partenaires concernés. Selon vos choix, Google affiche des publicités personnalisées, non personnalisées ou limitées. Si vous refusez tout, seules des publicités limitées peuvent s'afficher : vos données personnelles ne servent pas à les choisir, mais votre adresse IP sert toujours à les transmettre.  
+**Base légale (RGPD) :** votre consentement, lorsqu'il est requis.  
+**Changer d'avis :** là où ce choix s'applique, ouvrez Réglages > Options de confidentialité dans le jeu pour modifier ou retirer votre consentement à tout moment. Vous pouvez aussi réinitialiser ou supprimer l'identifiant publicitaire dans les réglages de votre appareil.
+
+## 5. Boutiques d'applications
+
+Google Play nous donne des statistiques globales, comme le nombre d'installations et de plantages, selon ses propres règles de confidentialité.
+
+Nous ne vendons pas vos données.
+
+## 6. Sécurité
+
+Les statistiques et les données publicitaires sont envoyées par des connexions chiffrées (HTTPS / TLS). Le jeu ne collecte ni nom, ni adresse e-mail, ni mot de passe.
+
+## 7. Vos droits
+
+Selon votre pays, et notamment en vertu du RGPD, vous pouvez demander l'accès à vos données personnelles, leur rectification ou leur effacement, vous opposer à leur utilisation, la limiter, en recevoir une copie, ou retirer votre consentement. Écrivez à [studio.hiccups@gmail.com](mailto:studio.hiccups@gmail.com).
+
+Les statistiques de jeu ne contiennent rien qui nous permette de vous reconnaître : même à votre demande, nous ne pouvons généralement pas retrouver celles qui viennent de votre appareil. Pour les données détenues par Google, utilisez les outils de votre compte Google ou les réglages de votre appareil.
+
+Vous pouvez aussi adresser une réclamation à la [CNIL](https://www.cnil.fr/fr/plaintes) ou à l'autorité de protection des données de votre pays.
+
+## 8. Enfants
+
+Pawflake est un jeu de réflexion tout public. Il ne s'adresse pas aux enfants de moins de 16 ans.
+
+## 9. Modifications
+
+Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.
